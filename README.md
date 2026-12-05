@@ -1,10 +1,10 @@
 # oomguard
 
-> **Beta.** Tested with simulated readings, a real memory fill on a 64GB Mac mini, and CI on
-> macOS 14 and 15 (Apple Silicon and Intel). Thresholds are first estimates; run it with
-> `--dry-run` for a while if you want to see what it would do before trusting it.
+> **The agent-native OOM killer for macOS.**
 
-An early OOM killer for macOS, in the spirit of [earlyoom] and [systemd-oomd].
+Linux-inspired memory protection for agentic development. oomguard warns Claude Code, Codex,
+Antigravity, and other configured coding agents, then kills the biggest runaway job before
+memory exhaustion freezes your Mac.
 
 When a job asks for more memory than a Mac has, macOS does not kill it. It compresses memory,
 grows swap, pauses your apps behind a "Your system has run out of application memory" dialog,
